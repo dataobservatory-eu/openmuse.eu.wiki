@@ -2,6 +2,13 @@
 
 1. Each organization must have a Legal Entity Appointed Representative (LEAR) appointed by the Beneficiary's legal representative (blue-ink signature; LEAR documents uploaded in the Participant Register) is the centrepiece of the chain of trust. More in the section [LEAR appointment and validation](https://webgate.ec.europa.eu/funding-tenders-opportunities/display/OM/LEAR+appointment+and+validation).
 
+If you are a new LEAR, you received at one point an email with 
+subject: PIC 12345678901 LEAR validated/extended
+with your PIC number. 
+
+It informs you that they sent you a PIN number to your telephone or via post.  
+You may need this PIN number when you try to log into your ECAS tender profile, and appoint people with the right to sign documents.
+
 2. LEAR must authorize team members to handle electronic signatures:
 - Grant Agreements and amendments (Legal Signatories, known as LSIGNs)
 - Financial Statements (Financial Signatories, known as FSIGNs).
